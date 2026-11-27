@@ -25,9 +25,9 @@ _Nothing recorded yet._
 | JF-T2 | 2026-10-15 | chore | closed | Remove duplicate command copies (/quickload, /quicksave) now centralized at the user level (~/.claude/commands) | M.FLOW-T14 |
 | JF-T3 | 2026-10-16 | chore | closed | install.ps1 adds this repo's 9 .prose/commands stubs for the shared global commands, so any LLM client finds them | mindattic-agent-standard/install.ps1 run 2026-10-16 |
 | JF-T4 | 2026-10-16 | chore | closed | Bug hunt: run an exhaustive /bughunt over the whole repo and fix every real bug found (each fix under its own fix ticket), then hunt again; close this only when a full pass finds nothing | 2db79d7 |
-| JF-T5 | 2026-10-16 | chore | open | Run the full unit test suite and fix every failure (each under its own fix ticket) until it passes; put the passing run in --ref. No test project: close this wont-do saying so | user request 2026-10-16: approved repo sweep |
-| JF-T6 | 2026-10-16 | chore | open | Clean up code and docs: remove dead code, stale comments and outdated or duplicated docs, and simplify where behaviour doesn't change (/simplify); tests stay green | user request 2026-10-16: approved repo sweep |
-| JF-T7 | 2026-10-16 | docs | open | Bring README.md up to date with the code as it is now (what it is, setup, usage, commands, current state), following codex-standard/README-STYLE.md; README.htm regenerated if the repo has one | user request 2026-10-16: approved repo sweep |
+| JF-T5 | 2026-10-16 | chore | wont-do | Run the full unit test suite and fix every failure (each under its own fix ticket) until it passes; put the passing run in --ref. No test project: close this wont-do saying so | portfolio reset: no test project |
+| JF-T6 | 2026-10-16 | chore | wont-do | Clean up code and docs: remove dead code, stale comments and outdated or duplicated docs, and simplify where behaviour doesn't change (/simplify); tests stay green | portfolio reset: generic cleanup sweep |
+| JF-T7 | 2026-10-16 | docs | wont-do | Bring README.md up to date with the code as it is now (what it is, setup, usage, commands, current state), following codex-standard/README-STYLE.md; README.htm regenerated if the repo has one | portfolio reset: README is current; go-live edits are a new task |
 | JF-T8 | 2026-10-16 | docs | closed | Update USER_STORIES.md | — |
 | JF-T9 | 2026-10-19 | chore | wont-do | Convert tracked source files to LF line endings via .gitattributes, per HOUSE-LAW-13 (low priority) | — |
 | JF-T10 | 2026-10-20 | docs | closed | Publish JoyceFit docs to GitHub Pages via the shared Agency DocFX pipeline: run adopt-docs-site.ps1 (README.md as home page, docs/*.md as articles, API reference only where the code builds in CI), enable Pages with build_type=workflow, set the repo homepage URL, retire tools/build-readme.ps1 and README.htm, confirm the docs Actions run is green and https://mindattic.github.io/JoyceFit/ returns 200. Depends on MAT-T8. This is a static site: the Pages site is docs only and must not replace or clash with its real hosting (check MindAttic.Deploy first). | — |
@@ -46,3 +46,10 @@ _Nothing recorded yet._
 | JF-T23 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
 | JF-T24 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
 | JF-T25 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
+| JF-T26 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: generic bughunt sweep |
+| JF-T27 | 2026-11-27 | feature | open | Real details in, print files regenerated, deck fits every screen | — |
+| JF-T28 | 2026-11-27 | feature | open | Replace every placeholder with the client's real details | — |
+| JF-T29 | 2026-11-27 | feature | open | QR code and both PRINT PDFs carry the real number | — |
+| JF-T30 | 2026-11-27 | feature | open | The deck reads without cropping on 320x568 phones | — |
+| JF-T31 | 2026-11-27 | docs | open | Needs the client's details from the owner first. Replace every placeholder in frontpage.htm, flyer.htm, card.htm and deck.htm ((312) 555-0143, << CERT >>, << YEARS >>, << DEGREE >>, << GYM >>, << RATES >>/$##, << NEIGHBORHOODS >>, << EMAIL >>, << IG >>) and drop the README 'Before going live' table to a short note. Outcome: no placeholder left in any .htm file | — |
+| JF-T32 | 2026-11-27 | chore | open | With the real number in place, regenerate the SMS QR code (command in flyer.htm's header comment) in card and flyer, and re-export joycefit-businesscard-PRINT.pdf and joycefit-flyer-PRINT.pdf. Outcome: both PDFs carry the real number and a QR that opens a text to it | — |
