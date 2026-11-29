@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "Joyce Fit",
+  "kind": "web",
+  "tagline": "A complete launch kit for a one-person training business.",
+  "summary": "Joyce Fit is a ready-to-launch brand kit for a Chicago in-home personal trainer: a one-page website, a print-ready business card and tear-tab flyer, a logo set and a 15-slide launch deck, all plain static HTML with self-hosted fonts.",
+  "pitchTitle": "Every customer-facing piece, designed to match",
+  "pitch": [
+    "A solo trainer needs a site, a card, a flyer and a plan before the first client calls, and they all have to look like the same business. This kit delivers all of it in one repository, with a single brand running through every piece.",
+    "Every piece asks for the same action: **Text JOYCEFIT**. The website's call to action is an `sms:` link with the word pre-filled, and the card and every flyer tear-tab carry a QR code that opens the same text, so every lead arrives the same way.",
+    "The print files are ready for the printer, sized with bleed, and the fonts ship with the repo so nothing depends on a third-party font service. Open `index.htm` in a browser and the whole kit is there: no build step, no server."
+  ],
+  "audience": [
+    { "title": "Independent trainers and coaches", "text": "A matching website, card, flyer and logo set for a business that trains clients where they already are." },
+    { "title": "Designers and freelancers", "text": "A worked example of a small-business launch kit in plain HTML and CSS, with print-ready output and no framework." },
+    { "title": "Small-business owners", "text": "A deck that explains why each piece exists, where to post first and what to do next." }
+  ],
+  "features": [
+    { "title": "One-page website", "text": "A responsive page with a rotating location headline (one fixed phrase for visitors who prefer reduced motion), credentials, goals, places to train, a four-step start, rates and a closing call to action." },
+    { "title": "Print-ready business card", "text": "A front-and-back preview plus a print PDF for a standard 3.5 x 2 inch card with bleed, and a QR code that opens a pre-typed text." },
+    { "title": "Tear-tab flyer", "text": "A US Letter flyer for a lobby bulletin board with six tear-off tabs, each with the number and its own QR code, plus a print PDF." },
+    { "title": "A 15-slide launch deck", "text": "The idea, the text-in system, the offer, what is built, where to post first, social, other ways to grow and next steps; arrow keys move between slides and printing gives one per page." },
+    { "title": "A full logo set", "text": "Primary, reversed, one-colour and stacked logos plus the JF mark, all as SVG, with the mark doubling as the favicon." },
+    { "title": "One consistent brand", "text": "A five-colour palette from shared CSS variables and three self-hosted typefaces (Big Shoulders Display, Archivo and Chivo Mono) under the SIL Open Font License." },
+    { "title": "No build, no server", "text": "Every piece is static HTML: clone it, open the hub page, and preview or serve it with any static server." }
+  ],
+  "stepsTitle": "From kit to launch",
+  "steps": [
+    { "title": "Open the hub", "text": "`index.htm` links the site, card, flyer and deck." },
+    { "title": "Fill in the details", "text": "Replace the clearly marked placeholders (number, certification, years, rates, neighbourhoods, inbox, handle); each page's header comment lists them." },
+    { "title": "Regenerate the QR code", "text": "One documented `npx qrcode` command, then re-export the two print PDFs." },
+    { "title": "Print and publish", "text": "Send the card and flyer PDFs to the printer and put the site online." }
+  ],
+  "quickstart": {
+    "title": "See the whole kit",
+    "text": "Nothing needs a build step or a server.",
+    "lang": "bash",
+    "code": "git clone https://github.com/mindattic/JoyceFit.git\ncd JoyceFit\nstart index.htm"
+  },
+  "screenshots": [
+    { "src": "docs/images/site-desktop.png", "caption": "The website's desktop fold, with the Text JOYCEFIT call to action.", "alt": "Joyce Fit website hero reading Your gym is your living room, with a text-to-book button" },
+    { "src": "docs/images/hub.png", "caption": "The hub page that links all four pieces.", "alt": "Hub page with tiles for the site, card, flyer and deck" },
+    { "src": "docs/images/site-mobile.png", "caption": "The same site at phone width.", "alt": "Joyce Fit website on a narrow phone-width screen" },
+    { "src": "docs/images/business-card.png", "caption": "Business card front and back, with a QR code that opens a text.", "alt": "Joyce Fit business card front and back" },
+    { "src": "docs/images/flyer.png", "caption": "The US Letter flyer with six tear-off tabs.", "alt": "Joyce Fit flyer with headline, QR code and six tear-off tabs" }
+  ],
+  "stack": ["HTML", "CSS", "SVG", "Print PDF", "Self-hosted WOFF2 fonts"],
+  "ecosystem": {
+    "text": "Joyce Fit is a client launch kit built in the MindAttic workspace. It stands alone: no shared libraries, no build tooling, just files a printer and a browser can open."
+  },
+  "status": {
+    "stage": "Final details",
+    "headline": "Designed and built; waiting on the client's real details",
+    "text": "The site, card, flyer, deck and six logo lock-ups are built. Going live means replacing the placeholder number, credentials and rates with the real ones, regenerating the QR code and print files, and making sure the deck reads on small phones. Then the kit is handed over.",
+    "milestone": "Go-live kit: real details in, print files regenerated, deck fits every screen."
+  },
+  "callToAction": "Open the launch kit"
+}
