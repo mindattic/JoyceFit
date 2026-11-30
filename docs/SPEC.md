@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+**Place in the ecosystem:** a product (a client site and print kit) in the MindAttic ecosystem; it uses no platform service at runtime.
+
 A complete, static launch kit for a Chicago in-home personal trainer: a one-page website, a print-ready business
 card and tear-tab flyer, six logo lock-ups and a pitch deck, all plain HTML and CSS with self-hosted fonts and one
 call to action, "Text JOYCEFIT". The finished product is the kit with the client's real details in it, the print
@@ -65,3 +67,4 @@ None at runtime. Fonts (OFL) ship in `fonts/`; the PRINT PDFs are exported from 
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from BIBLE, README content (docs/overview.md), the code and the ticket history | MAT-T392 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: tree already abstract (one outcome epic, three capability features); no changes besides this section 1 line | MAT-T469 |
