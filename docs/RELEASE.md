@@ -32,8 +32,8 @@ tear-tab flyer, logo set and a pitch deck, all plain HTML/CSS with self-hosted f
 One epic: the kit has one finish line and no second system to build.
 
 ## 5. Out of scope (not before this milestone)
-- New pieces (social templates, booking, payments, a hosted domain) — the kit is complete as four pieces.
-- Generic sweeps: test runs (there is no test project), /simplify cleanups, exhaustive bughunts.
+MS-66 is the finished product: nothing is planned after it. The permanent rejections (new pieces, booking,
+payments, a hosted domain, generic sweeps) are on the **Never in the product** list in [SPEC.md](SPEC.md).
 
 ## 6. Current verified state
 - Site, card, flyer, deck and six logo lock-ups built; deck keyboard navigation fixed (41e20e7, JF-T20); deck
@@ -42,3 +42,5 @@ One epic: the kit has one finish line and no second system to build.
 ## 7. Decision record
 - 2026-11-27 — charter drafted from README/code/tickets; Legion vote: Approve, unanimous among voters that answered (plurality quorum reached), no dissent (9 of 9).
 - Triage: 5 open → done 0, duplicate 0, wont-do 4, kept 1 (JF-T15), new 2 (JF-T31 real details, JF-T32 QR and PRINT PDFs; JF-T31 needs the client details from the owner).
+- 2026-11-30 — MAT-T360 consolidation: 7 open → done 0, superseded 0, wont-do 0, kept 7; spec: built 4, active 3,
+  next milestones 0 stories (MS-66 is the finished product).

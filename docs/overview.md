@@ -8,6 +8,12 @@ A complete launch kit for a Chicago in-home personal trainer: one-page website, 
 
 Try it: clone the repo and open `index.htm` in a browser. Nothing needs a build step or a server.
 
+## Scope
+
+[SPEC.md](SPEC.md) is the complete product, and what is never in it. [RELEASE.md](RELEASE.md) is its one finish
+line, MS-66 "Go-live kit": the client's real details in, the print files regenerated and the deck reading on small
+phones. After that the kit is handed over; nothing more is built.
+
 ## Why
 
 - Launch a one-person training business with every customer-facing piece already designed to match.

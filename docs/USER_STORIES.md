@@ -53,3 +53,11 @@ _Nothing recorded yet._
 | JF-T30 | 2026-11-27 | feature | open | The deck reads without cropping on 320x568 phones | — |
 | JF-T31 | 2026-11-27 | docs | open | Needs the client's details from the owner first. Replace every placeholder in frontpage.htm, flyer.htm, card.htm and deck.htm ((312) 555-0143, << CERT >>, << YEARS >>, << DEGREE >>, << GYM >>, << RATES >>/$##, << NEIGHBORHOODS >>, << EMAIL >>, << IG >>) and drop the README 'Before going live' table to a short note. Outcome: no placeholder left in any .htm file | — |
 | JF-T32 | 2026-11-27 | chore | open | With the real number in place, regenerate the SMS QR code (command in flyer.htm's header comment) in card and flyer, and re-export joycefit-businesscard-PRINT.pdf and joycefit-flyer-PRINT.pdf. Outcome: both PDFs carry the real number and a QR that opens a text to it | — |
+| JF-T33 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 01f8da6 |
+| JF-T34 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| JF-T35 | 2026-11-30 | feature | closed | Site, card, flyer, deck and logo set that all say the same thing | built: docs/BIBLE.md section 6 |
+| JF-T36 | 2026-11-30 | feature | closed | The four customer-facing pieces and the brand | built |
+| JF-T37 | 2026-11-30 | feature | closed | As a prospect, I read a responsive one-page site and text JOYCEFIT from it | built: frontpage.htm, 74b6066 JF-T13 |
+| JF-T38 | 2026-11-30 | feature | closed | As the trainer, I hand out a business card and pin a tear-tab flyer, both print-ready with bleed | built: card.htm, flyer.htm |
+| JF-T39 | 2026-11-30 | feature | closed | As the trainer, I page through a 15-slide deck by keyboard or swipe | built: deck.htm, 41e20e7 JF-T20, ec0bf63 JF-T12 |
+| JF-T40 | 2026-11-30 | feature | closed | As the trainer, I have six logo lock-ups in one palette and self-hosted type | built: joycefit-*.svg, d9334cc JF-T22 |
