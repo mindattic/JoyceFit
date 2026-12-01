@@ -29,10 +29,12 @@ and pitch deck that all say the same thing.
                  ──► card.htm        business card preview  ─► joycefit-businesscard-PRINT.pdf
                  ──► flyer.htm       tear-tab flyer (Letter) ─► joycefit-flyer-PRINT.pdf
                  ──► deck.htm        15-slide scroll-snap deck
- fonts/ (WOFF2, OFL)   joycefit-*.svg (six logo lock-ups)   docs/images (screenshots)
+ brand.css (fonts, palette, type stacks: linked by every page)   fonts/ (WOFF2, OFL)   joycefit-*.svg (six logo lock-ups)   docs/images (screenshots)
 ```
 ### 4.1 Files
-Each `.htm` is self-contained HTML + CSS sharing one palette and three typefaces.
+Each `.htm` is plain HTML + CSS that opens straight from disk. The brand (the `@font-face` rules, the palette and
+the three type stacks) lives once in `brand.css`, linked before each page's own `<style>`, which holds only that
+page's layout (JF-T42).
 ### 4.2 The nouns
 The hub, the site, the card, the flyer, the deck, the brand (logos, palette, type).
 ### 4.3 The verbs

@@ -23,25 +23,10 @@
 <link rel="icon" href="joycefit-mark.svg">
 <link rel="preload" href="fonts/BigShouldersDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Archivo-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="brand.css">
 <style>
-  /* Self-hosted so the site owes nothing to a third party and loads instantly.
-     All three families are SIL Open Font License — free for commercial use. */
-  @font-face{font-family:"Big Shoulders Display";src:url(fonts/BigShouldersDisplay-Black.woff2) format("woff2");font-weight:900;font-display:swap}
-  @font-face{font-family:"Big Shoulders Display";src:url(fonts/BigShouldersDisplay-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
-  @font-face{font-family:"Archivo";src:url(fonts/Archivo-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Archivo";src:url(fonts/Archivo-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
-  @font-face{font-family:"Archivo";src:url(fonts/Archivo-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
-  @font-face{font-family:"Chivo Mono";src:url(fonts/ChivoMono-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
-  @font-face{font-family:"Chivo Mono";src:url(fonts/ChivoMono-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 
-  :root{
-    --ink:#16130E; --bone:#F2ECDF; --scarlet:#C42E22; --steel:#7B7A72;
-    --rule:#D8D1C2; --paper:#FBF8F1;
-    --display:"Big Shoulders Display","Big Shoulders",Impact,Haettenschweiler,"Arial Narrow",sans-serif;
-    --body:"Archivo","Helvetica Neue",Arial,sans-serif;
-    --mono:"Chivo Mono",ui-monospace,"SF Mono",Menlo,monospace;
-    --gut:clamp(20px,5vw,64px);
-  }
+  :root{ --gut:clamp(20px,5vw,64px); }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--body);

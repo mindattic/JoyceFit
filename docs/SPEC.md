@@ -43,7 +43,7 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 - **S1.1.3 Pitch deck** — JF-T39 — built (deck.htm, 41e20e7 JF-T20, ec0bf63 JF-T12).
 - **S1.1.4 Logo set** — JF-T40 — built (six `joycefit-*.svg`, d9334cc JF-T22).
 - **S1.1.5 The hub** — JF-T41 — built (index.htm, ac66be6).
-- **S1.1.6 One brand stylesheet (debt)** — JF-T42 — MS-66
+- **S1.1.6 One brand stylesheet (debt)** — JF-T42 — built
   Acceptance: Given the five pages, then the fonts, the palette and the type stacks come from one `brand.css` that
   every page links, and each page keeps only its own layout; the pages look as before.
 

@@ -63,7 +63,7 @@ The hub page (`index.htm`) links the four pieces.
 | `joycefit-mark.svg` | JF mark, also the favicon |
 | `joycefit-mark-ink.svg` | JF mark in ink colour |
 
-Palette (from the CSS variables): ink `#16130E`, bone `#F2ECDF`, scarlet `#C42E22`, steel `#7B7A72`, paper `#FBF8F1`. Typefaces: Big Shoulders Display, Archivo and Chivo Mono, self-hosted as WOFF2 in `fonts/` (all SIL Open Font License, per the note in `frontpage.htm`).
+Palette (the CSS variables in `brand.css`, which every page links): ink `#16130E`, bone `#F2ECDF`, scarlet `#C42E22`, steel `#7B7A72`, paper `#FBF8F1`. Typefaces: Big Shoulders Display, Archivo and Chivo Mono, self-hosted as WOFF2 in `fonts/` (all SIL Open Font License), declared once in `brand.css`.
 
 ## Quick start
 
@@ -111,6 +111,7 @@ JoyceFit/
   joycefit-flyer-PRINT.pdf          flyer print file
   deck.htm                          15-slide launch deck
   joycefit-logo-*.svg, joycefit-mark*.svg   logo set
+  brand.css                         the brand once: @font-face rules, palette and type stacks (every page links it)
   fonts/                            self-hosted WOFF2 fonts
   _shots/                           original screenshots
   docs/images/                      README images
