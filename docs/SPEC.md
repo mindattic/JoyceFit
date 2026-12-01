@@ -67,4 +67,4 @@ None at runtime. Fonts (OFL) ship in `fonts/`; the PRINT PDFs are exported from 
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from BIBLE, README content (docs/overview.md), the code and the ticket history | MAT-T392 |
-| 2026-11-30 | MAT-T462 source-to-sea pass: tree already abstract (one outcome epic, three capability features); no changes besides this section 1 line | MAT-T469 |
+| 2026-11-30 | MAT-T462 single-source pass: tree already abstract (one outcome epic, three capability features); no changes besides this section 1 line | MAT-T469 |
