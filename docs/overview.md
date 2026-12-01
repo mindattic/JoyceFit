@@ -48,7 +48,9 @@ The hub page (`index.htm`) links the four pieces.
 
 ### Deck
 
-`deck.htm` is a 15-slide, full-screen presentation: the idea, why trust him, the text-in system, the offer, the phone number, what's built (brand, website, card, flyer), where to post first, social, other ways to grow, what is needed from the client, and next steps. Slides scroll-snap; arrow keys and Page Up/Down move between them, and printing gives one slide per page.
+`deck.htm` is a 15-slide, full-screen presentation: the idea, why trust him, the text-in system, the offer, the phone number, what's built (brand, website, card, flyer), where to post first, social, other ways to grow, what is needed from the client, and next steps. Slides scroll-snap; arrow keys and Page Up/Down move between them, and printing gives one slide per page. On a
+phone 480 px wide or less a slide is at least one screen tall and grows to fit its content (snapping turns gentle),
+so nothing is cropped down to 320x568.
 
 ![Deck title slide: "A launch plan for Brendan Joyce"](images/deck.png)
 

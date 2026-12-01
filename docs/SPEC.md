@@ -53,8 +53,9 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
   `555-0143`, `$#` or `<<` placeholder is left in any `.htm` file. Needs the details from the owner.
 #### F2.2 Print files — JF-T29 — MS-66
 - Task JF-T32: the QR codes and both `*-PRINT.pdf` files carry the real number.
-#### F2.3 Deck on small phones — JF-T30 — MS-66
-- Task JF-T15: on a 320x568 phone every deck slide fits without its content cut off.
+#### F2.3 Deck on small phones — JF-T30 — built
+- Task JF-T15: on a 320x568 phone every deck slide fits without its content cut off. Built: measured, no slide
+  clips its text at 320x568 or 390x844 (before: slides 6, 7, 8, 11, 12, 13, 15).
 
 ## 5. Non-functional requirements
 - Each page opens straight from disk with no console errors, fits phone and desktop widths with no sideways scroll,

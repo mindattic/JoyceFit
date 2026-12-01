@@ -25,6 +25,12 @@
      overflow sideways and grow a horizontal scrollbar under the slides. */
   .slide{height:100vh;width:100%;scroll-snap-align:start;display:flex;flex-direction:column;
          justify-content:center;padding:6vw 8vw;position:relative;overflow:hidden}
+  /* Small phones (JF-T15): a slide is at least one screen tall and grows to fit its content instead of
+     cropping it, and snapping turns gentle so a tall slide can be read to its end. */
+  @media(max-width:480px){
+    .deck{scroll-snap-type:y proximity}
+    .slide{height:auto;min-height:100vh;overflow:visible}
+  }
   .slide.dark{background:var(--ink);color:var(--bone)}
   .slide.light{background:var(--paper);color:var(--ink)}
   .slide.scarlet{background:var(--scarlet);color:var(--bone)}
@@ -394,7 +400,9 @@
     entries.forEach(function(e){
       if(e.isIntersecting){ setActive(slides.indexOf(e.target)); }
     });
-  }, {root: deck, threshold: .6});
+  // The slide under the middle of the screen is the current one, however tall it is (a slide that grows
+  // past one screen on a small phone may never be 60% visible).
+  }, {root: deck, rootMargin: '-50% 0px -50% 0px', threshold: 0});
   slides.forEach(function(s){ io.observe(s); });
 
   document.getElementById('prev').addEventListener('click', function(){ go(current-1); });
