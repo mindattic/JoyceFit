@@ -42,6 +42,10 @@ Status is **built** (closed ticket, with evidence) or **MS-n**: the milestone in
 - **S1.1.2 Card and flyer** — JF-T38 — built (card.htm, flyer.htm).
 - **S1.1.3 Pitch deck** — JF-T39 — built (deck.htm, 41e20e7 JF-T20, ec0bf63 JF-T12).
 - **S1.1.4 Logo set** — JF-T40 — built (six `joycefit-*.svg`, d9334cc JF-T22).
+- **S1.1.5 The hub** — JF-T41 — built (index.htm, ac66be6).
+- **S1.1.6 One brand stylesheet (debt)** — JF-T42 — MS-66
+  Acceptance: Given the five pages, then the fonts, the palette and the type stacks come from one `brand.css` that
+  every page links, and each page keeps only its own layout; the pages look as before.
 
 ### E2. Go-live kit — JF-T27 — MS-66 (active)
 #### F2.1 Real details — JF-T28 — MS-66
@@ -68,3 +72,4 @@ None at runtime. Fonts (OFL) ship in `fonts/`; the PRINT PDFs are exported from 
 |---|---|---|
 | 2026-11-30 | Specification written from BIBLE, README content (docs/overview.md), the code and the ticket history | MAT-T392 |
 | 2026-11-30 | MAT-T462 single-source pass: tree already abstract (one outcome epic, three capability features); no changes besides this section 1 line | MAT-T469 |
+| 2026-11-30 | Build-up comb (MAT-T484): built S1.1.5 the hub (JF-T41), which no story covered; debt S1.1.6 (JF-T42), the brand block copied with drift into five pages | JF-T42 |

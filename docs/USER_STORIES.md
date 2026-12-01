@@ -61,3 +61,5 @@ _Nothing recorded yet._
 | JF-T38 | 2026-11-30 | feature | closed | As the trainer, I hand out a business card and pin a tear-tab flyer, both print-ready with bleed | built: card.htm, flyer.htm |
 | JF-T39 | 2026-11-30 | feature | closed | As the trainer, I page through a 15-slide deck by keyboard or swipe | built: deck.htm, 41e20e7 JF-T20, ec0bf63 JF-T12 |
 | JF-T40 | 2026-11-30 | feature | closed | As the trainer, I have six logo lock-ups in one palette and self-hosted type | built: joycefit-*.svg, d9334cc JF-T22 |
+| JF-T41 | 2026-11-30 | feature | closed | As the owner or client, I open one hub page (index.htm, the site root) that links the site, card, flyer and deck with a preview of each | built: ac66be6 (index.htm) |
+| JF-T42 | 2026-11-30 | chore | open | Abstract and rebuild the brand tokens: the seven @font-face rules, the palette (JF-LAW-2) and the three type stacks are copied into all five .htm pages and have drifted (the card's stacks differ); one brand.css holds them and every page links it, keeping only its own layout | — |
