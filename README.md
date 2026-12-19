@@ -2,7 +2,7 @@
 # JoyceFit
 
 <!-- mindattic:showcase -->
-**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/joycefit/)**
+[![JoyceFit tour](https://mindattic.com/projects/joycefit/shots/joycefit-shot-00.jpg)](https://mindattic.com/projects/joycefit/)
 <!-- /mindattic:showcase -->
 
 A complete launch kit for a Chicago in-home personal trainer: one-page website, print-ready business card and tear-tab flyer, logo set and a pitch deck, all static HTML with self-hosted fonts.
